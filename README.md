@@ -1,11 +1,11 @@
-# Hi, I'm Martín 👋
+# Hi, I'm Martín 
 
 **Product leader who ships.** I turn messy, high-stakes problems into products people trust, and I build my own tools on the side to see how far one person with AI agents can go.
 
-- 💼 **Wealth business unit owner at [TaxDown](https://taxdown.es)**, Spain's leading tax platform (4M+ users). I run products for crypto, brokerage and property investors like a company within the company: own P&L, cross-functional team, every bet tied to a measurable result.
-- 📈 Grew paid conversion for investors **from 5.6% to 15%** and NPS **from 58 to 75**. I ship crypto-tax tooling where every number has to be right: exchange integrations, FIFO cost basis, realised PnL.
-- 🚀 **Founder before that.** I took [Closer](https://www.elmundo.es/tecnologia/2024/03/15/65f2cf4ee9cf4a27418b4593.html), a hyper-local social app, from zero to **#1 on the App Store in under 10 months**: 160K+ downloads, 45K+ monthly users, €600K raised.
-- 🤖 **AI-native builder.** Claude Code and Codex are part of how I research, prototype and ship, at work and in everything below.
+- **Wealth business unit owner at [TaxDown](https://taxdown.es)**, Spain's leading tax platform (4M+ users). I run products for crypto, brokerage and property investors like a company within the company: own P&L, cross-functional team, every bet tied to a measurable result.
+- Grew payment conversion for investors **from 5.6% to 15%** and NPS **from 58 to 75**. I ship crypto-tax tooling where every number has to be right: exchange integrations, FIFO cost basis, realised PnL.
+- **Founder before that.** I took [Closer](https://www.elmundo.es/tecnologia/2024/03/15/65f2cf4ee9cf4a27418b4593.html), a hyper-local social app, from zero to **#1 on the App Store in under 10 months**: 160K+ downloads, 45K+ monthly users, €600K raised.
+- **AI-native builder.** Claude Code and Codex are part of how I research, prototype and ship, at work and in everything below.
 
 ## What I build on the side
 
